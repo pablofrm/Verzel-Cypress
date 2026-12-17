@@ -1,0 +1,14 @@
+{
+  "name": "verzel-cypress",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Automação Cypress com Page Object dos casos de teste da Verzel Store",
+  "scripts": {
+    "test": "cypress run",
+    "cypress:open": "cypress open"
+  },
+  "devDependencies": {
+    "cypress": "^14.5.0",
+    "cypress-mochawesome-reporter": "^3.8.2"
+  }
+}
