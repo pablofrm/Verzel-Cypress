@@ -85,3 +85,11 @@ A lógica principal é a mesma da automação Playwright: adicionar produtos, ap
 ## Autor
 
 Pablo Fernando Ramos Martins — Analista de QA.
+
+## Resultado esperado
+
+11 cenários executados, com relatório HTML, vídeo e prints. Os bugs conhecidos estão documentados com esperado versus atual.
+
+## Problemas comuns
+
+Se o Cypress não encontrar o executável, rode `npx cypress install`. Se a instalação travar, limpe o cache da versão e instale novamente.
